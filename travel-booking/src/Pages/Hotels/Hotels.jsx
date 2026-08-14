@@ -1,10 +1,15 @@
 import { Link } from "react-router-dom";
 import "./Hotels.css";
+import goaImage from "./goa.jpeg";
+import manaliImage from "./manali.jpeg";
+import jaipurImage from "./jaipur.jpeg";
+import kashmirImage from "./Kashmir.jpeg";
 
 const hotels = [
   {
     name: "Goa Beach Resort",
     location: "Goa",
+    image: goaImage,
     price: "₹3,000",
     rating: "5.0",
     facilities: "Wi-Fi • Pool • Parking"
@@ -12,6 +17,7 @@ const hotels = [
   {
     name: "Mountain View Hotel",
     location: "Manali",
+    image: manaliImage,
     price: "₹2,500",
     rating: "4.8",
     facilities: "Wi-Fi • AC • Restaurant"
@@ -19,6 +25,7 @@ const hotels = [
   {
     name: "Royal Palace Hotel",
     location: "Jaipur",
+    image: jaipurImage,
     price: "₹2,800",
     rating: "4.7",
     facilities: "Wi-Fi • Pool • Restaurant"
@@ -26,9 +33,11 @@ const hotels = [
   {
     name: "Kashmir Valley Resort",
     location: "Kashmir",
+    image: kashmirImage,
     price: "₹4,000",
     rating: "4.9",
     facilities: "Wi-Fi • Parking • Room Service"
+  
   }
 ];
 
@@ -50,7 +59,7 @@ function Hotels() {
           <div className="hotel-card" key={index}>
 
             <div className="hotel-image">
-              <span>Hotel</span>
+              <img src={hotel.image} alt={hotel.name} />
             </div>
 
             <div className="hotel-content">

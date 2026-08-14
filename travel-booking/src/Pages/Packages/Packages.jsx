@@ -1,9 +1,14 @@
 import { Link } from "react-router-dom";
 import "./Packages.css";
+import goaImage from "./goapak.jpeg";
+import manaliImage from "./manalipck.jpeg";
+import kashmirImage from "./kashmirpck.jpeg";
+import jaipurImage from "./jaipurpck.jpeg";
 
 const packages = [
   {
     name: "Goa Explorer",
+    image: goaImage,
     duration: "5 Days / 4 Nights",
     price: "₹18,999",
     includes: "Hotel • Breakfast • Sightseeing"
@@ -11,18 +16,21 @@ const packages = [
   {
     name: "Manali Adventure",
     duration: "6 Days / 5 Nights",
+    image: manaliImage,
     price: "₹22,999",
     includes: "Hotel • Transport • Sightseeing"
   },
   {
     name: "Kashmir Paradise",
     duration: "7 Days / 6 Nights",
+    image: kashmirImage,
     price: "₹29,999",
     includes: "Hotel • Breakfast • Transport"
   },
   {
     name: "Rajasthan Heritage",
     duration: "5 Days / 4 Nights",
+    image: jaipurImage,
     price: "₹19,999",
     includes: "Hotel • Breakfast • City Tour"
   }
@@ -46,6 +54,7 @@ function Packages() {
           <div className="package-card" key={index}>
 
             <div className="package-top">
+              <img src={pkg.image} alt={pkg.name} />
               <span>POPULAR</span>
             </div>
 

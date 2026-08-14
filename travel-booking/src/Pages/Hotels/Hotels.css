@@ -24,21 +24,17 @@
 }
 
 .hotel-image {
+  position: relative;
   min-height: 250px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #6bb5df, #23649b);
+}
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  background: linear-gradient(
-    135deg,
-    #6bb5df,
-    #23649b
-  );
-
-  color: white;
-  font-size: 25px;
-  font-weight: bold;
+.hotel-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
 }
 
 .hotel-content {
