@@ -39,46 +39,6 @@ function Home() {
 
       </section>
 
-      {/* Search Section */}
-      <section className="search-section">
-
-        <div className="search-box">
-
-          <div className="search-field">
-            <label>Destination</label>
-            <input
-              type="text"
-              placeholder="Where do you want to go?"
-            />
-          </div>
-
-          <div className="search-field">
-            <label>Check-in</label>
-            <input type="date" />
-          </div>
-
-          <div className="search-field">
-            <label>Check-out</label>
-            <input type="date" />
-          </div>
-
-          <div className="search-field">
-            <label>Guests</label>
-            <input
-              type="number"
-              min="1"
-              placeholder="Guests"
-            />
-          </div>
-
-          <button className="search-btn">
-            Search
-          </button>
-
-        </div>
-
-      </section>
-
       {/* Features */}
       <section className="features-section">
 
