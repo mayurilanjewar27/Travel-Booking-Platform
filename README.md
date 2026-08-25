@@ -203,7 +203,14 @@ Travel-Booking-Platform/
     ├── server.js 
     └── package.json added
 
+
 ## 👩‍💻 Author
 
-**Mayuri Lanjewar**
+### Mayuri Lanjewar
+
+Computer Engineering Student | MERN Stack Developer
+
+**GitHub:**  
+https://github.com/mayurilanjewar27
+
 
