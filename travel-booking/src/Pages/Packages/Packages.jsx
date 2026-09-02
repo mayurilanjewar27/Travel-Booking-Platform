@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./Packages.css";
 import goaImage from "./goapak.jpeg";
@@ -5,7 +6,7 @@ import manaliImage from "./manalipck.jpeg";
 import kashmirImage from "./kashmirpck.jpeg";
 import jaipurImage from "./jaipurpck.jpeg";
 
-const packages = [
+const fallbackPackages = [
   {
     name: "Goa Explorer",
     image: goaImage,
@@ -36,7 +37,29 @@ const packages = [
   }
 ];
 
+const apiUrl = import.meta.env.VITE_API_URL || "https://travel-booking-backend-4z4f.onrender.com";
+
 function Packages() {
+  const [packages, setPackages] = useState(fallbackPackages);
+
+  useEffect(() => {
+    fetch(`${apiUrl}/api/packages`)
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Packages request failed");
+        }
+        return response.json();
+      })
+      .then((data) => {
+        if (Array.isArray(data.packages) && data.packages.length > 0) {
+          setPackages(data.packages);
+        }
+      })
+      .catch(() => {
+        setPackages(fallbackPackages);
+      });
+  }, []);
+
   return (
     <div className="packages-page">
 
